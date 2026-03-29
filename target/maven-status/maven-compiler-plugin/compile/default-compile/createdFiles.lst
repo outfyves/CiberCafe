@@ -1,0 +1,6 @@
+cibercafe/modelo/Cliente.class
+cibercafe/gui/FormClientes.class
+cibercafe/dao/ClienteDAO.class
+cibercafe/gui/VentanaPrincipal.class
+cibercafe/gui/FormClientes$1.class
+cibercafe/conexion/ConexionBD.class
